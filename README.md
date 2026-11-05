@@ -30,3 +30,7 @@ git-secrets-history scan --repo . --since-commit HEAD~500 --allowlist .secretsig
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [secrets-precommit](https://github.com/moveeeax/secrets-precommit/issues/1).
